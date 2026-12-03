@@ -4,10 +4,10 @@ set -euo pipefail
 
 docker pull bfren/alpine
 
-BASE_VERSION="7.0.3"
+BASE_VERSION="7.0.4"
 echo "Base: ${BASE_VERSION}"
 
-POSTGRESQL_VERSIONS="14 15 16 17 18"
+POSTGRESQL_VERSIONS="14 15 16 17 18 19"
 for V in ${POSTGRESQL_VERSIONS} ; do
 
     echo "PostgreSQL ${V}"
