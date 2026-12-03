@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.1.0] - 2026-12-03
+
+### Added
+
+- PostgreSQL 19 (19.0, on Alpine 3.24), published as `postgresql19`, `postgresql19.0` and the same version tags as the
+  other PostgreSQL versions.
+
+### Changed
+
+- Base image updated to `bfren/alpine-s6` [7.0.4](https://github.com/bfren/docker-alpine-s6/blob/v7.0.4/CHANGELOG.md),
+  which adds `bf pkg install --fallback-revision` and `bf pkg installed`.
+
 ## [6.0.3] - 2026-11-25
 
 ### Changed
@@ -59,6 +71,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   that much memory to back up.
 - `pg-export dump` is refused - `/backup/dump.sql` would replace the whole cluster on the next start.
 
+[6.1.0]: https://github.com/bfren/docker-postgresql/compare/v6.0.3...v6.1.0
 [6.0.3]: https://github.com/bfren/docker-postgresql/compare/v6.0.2...v6.0.3
 [6.0.2]: https://github.com/bfren/docker-postgresql/compare/v6.0.1...v6.0.2
 [6.0.1]: https://github.com/bfren/docker-postgresql/compare/v6.0.0...v6.0.1

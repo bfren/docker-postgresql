@@ -44,7 +44,7 @@ docker compose exec db pg psql myapp      # in the myapp database
 
 ## Features
 
-* 🐘 PostgreSQL 14 to 18 - choose with the image tag
+* 🐘 PostgreSQL 14 to 19 - choose with the image tag
 * 🚀 User and database(s) created on first start, as a UTF-8 cluster
 * 💾 Every database backed up every eight hours, optionally compressed, with old backups deleted automatically
 * ♻️ Restore a backup with one command - or by leaving it in `/backup` before the container starts
@@ -61,15 +61,16 @@ Images are published to Docker Hub (`bfren/postgresql`) and Quay.io (`quay.io/bf
 | ----------------------- | ---------------------- | -------------------------------------------------- |
 | `postgresqlN`           | `postgresql18`         | You want the latest image for a PostgreSQL version |
 | `postgresqlN-MAJOR`     | `postgresql18-6`       | You want updates, but not breaking changes         |
-| `postgresqlN-MINOR`     | `postgresql18-6.0`     | You want fixes only - **recommended**              |
-| `postgresqlN-VERSION`   | `postgresql18-6.0.3`   | You want to pin this image exactly                 |
+| `postgresqlN-MINOR`     | `postgresql18-6.1`     | You want fixes only - **recommended**              |
+| `postgresqlN-VERSION`   | `postgresql18-6.1.0`   | You want to pin this image exactly                 |
 | `postgresqlN.M`         | `postgresql18.7`       | You want an exact PostgreSQL release               |
-| `postgresqlN.M-VERSION` | `postgresql18.7-6.0.3` | You want to pin both                               |
+| `postgresqlN.M-VERSION` | `postgresql18.7-6.1.0` | You want to pin both                               |
 
 A new `MAJOR` version means a breaking change. Before moving to one, read the [changelog](CHANGELOG.md), where each breaking change is marked **Breaking**.
 
 | PostgreSQL | Release | Alpine | Supported until |
 | ---------- | ------- | ------ | --------------- |
+| 19         | 19.0    | 3.24   | November 2031   |
 | 18         | 18.7    | 3.24   | November 2030   |
 | 17         | 17.12   | 3.24   | November 2029   |
 | 16         | 16.16   | 3.24   | November 2028   |
