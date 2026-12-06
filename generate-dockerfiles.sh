@@ -4,10 +4,10 @@ set -euo pipefail
 
 docker pull bfren/alpine
 
-BASE_VERSION="7.0.4"
+BASE_VERSION="7.1.0"
 echo "Base: ${BASE_VERSION}"
 
-POSTGRESQL_VERSIONS="14 15 16 17 18"
+POSTGRESQL_VERSIONS="14 15 16 17 18 19"
 for V in ${POSTGRESQL_VERSIONS} ; do
 
     echo "PostgreSQL ${V}"
@@ -15,7 +15,7 @@ for V in ${POSTGRESQL_VERSIONS} ; do
     if [ -f "${ALPINE_EDITION_FILE}" ] ; then
         ALPINE_EDITION=`cat ${ALPINE_EDITION_FILE}`
     else
-        ALPINE_EDITION="3.24"
+        ALPINE_EDITION="3.25"
     fi
 
     DOCKERFILE=$(docker run \
