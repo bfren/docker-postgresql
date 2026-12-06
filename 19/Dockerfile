@@ -1,4 +1,4 @@
-FROM quay.io/bfren/alpine-s6:alpine3.24-7.0.4
+FROM quay.io/bfren/alpine-s6:alpine3.25-7.1.0
 
 LABEL org.opencontainers.image.source="https://github.com/bfren/docker-postgresql"
 
@@ -9,7 +9,7 @@ ARG BF_VERSION
 EXPOSE 5432
 
 COPY ./overlay /
-COPY ./18/overlay /
+COPY ./19/overlay /
 
 ENV \
     # set to "1" to compress backup sql files
