@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.1.1] - 2026-12-16
+
+### Changed
+
+- PostgreSQL 17, 18 and 19 move to Alpine 3.25.1 with the new base image. The PostgreSQL versions are unchanged.
+
+### Security
+
+- Base image updated to `bfren/alpine-s6` [7.1.1](https://github.com/bfren/docker-alpine-s6/blob/v7.1.1/CHANGELOG.md),
+  which fixes a use-after-free in BusyBox `awk` (CVE-2026-38753).
+
 ## [6.1.0] - 2026-12-06
 
 ### Added
@@ -79,6 +90,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   that much memory to back up.
 - `pg-export dump` is refused - `/backup/dump.sql` would replace the whole cluster on the next start.
 
+[6.1.1]: https://github.com/bfren/docker-postgresql/compare/v6.1.0...v6.1.1
 [6.1.0]: https://github.com/bfren/docker-postgresql/compare/v6.0.4...v6.1.0
 [6.0.4]: https://github.com/bfren/docker-postgresql/compare/v6.0.3...v6.0.4
 [6.0.3]: https://github.com/bfren/docker-postgresql/compare/v6.0.2...v6.0.3
