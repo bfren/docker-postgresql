@@ -1,6 +1,6 @@
 services:
   db:
-    image: quay.io/bfren/postgresql:postgresql18-6.0
+    image: quay.io/bfren/postgresql:postgresql18-6.1
     restart: unless-stopped
     environment:
       - BF_PG_APPLICATION=myapp
