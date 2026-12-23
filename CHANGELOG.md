@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.1.3] - 2026-12-23
+
+### Changed
+
+- Base image updated to `bfren/alpine-s6` [7.1.3](https://github.com/bfren/docker-alpine-s6/blob/v7.1.3/CHANGELOG.md),
+  which includes `tzdata`, so setting `BF_TZ` no longer needs network access when the container starts.
+  The PostgreSQL and Alpine versions are unchanged.
+- `docker-compose.yml` and the Quickstart use `postgresql18-6.1`, as the `postgresql18-6.0` tag no longer gets updates.
+
 ## [6.1.2] - 2026-12-21
 
 ### Changed
@@ -98,6 +107,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   that much memory to back up.
 - `pg-export dump` is refused - `/backup/dump.sql` would replace the whole cluster on the next start.
 
+[6.1.3]: https://github.com/bfren/docker-postgresql/compare/v6.1.2...v6.1.3
 [6.1.2]: https://github.com/bfren/docker-postgresql/compare/v6.1.1...v6.1.2
 [6.1.1]: https://github.com/bfren/docker-postgresql/compare/v6.1.0...v6.1.1
 [6.1.0]: https://github.com/bfren/docker-postgresql/compare/v6.0.4...v6.1.0
